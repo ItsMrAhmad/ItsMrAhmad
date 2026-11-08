@@ -1,6 +1,4 @@
 # 💫 I'm Muhammad Ahmad:
-🛠️ I’m currently working on SocialBee - a social media manager website<br>🤝 I’m looking to collaborate on interesting web development projects<br>💡 I’m looking for help with building better and more useful developer tools<br>🌱 I’m currently learning and improving my web development skills<br>💬 Ask me about web development, websites, and GitHub<br>⚡ Fun fact: I enjoy turning ideas into working projects
-
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Its___mrahmad) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammad-ahmad025) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/ItsMrAhmad) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:itsmrahmadasghar@gmail.com) 
